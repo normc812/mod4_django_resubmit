@@ -1,6 +1,30 @@
-myvenv/
-__pycache__/
+# python
 *.py[cod]
-db.sqlite3
+*~
+__pycache__/
+
+#env 
 .env
+myvenv/
+venv/
+
+#database   
+db.sqlite3
+
+#static folder at project root
+/static/
+
+#windows
+Thumbs.db*
+ethumbs*.db
+Ddesktop.ini
+$RECYCLE.BIN/
+
+# visual studio code
 .vscode/
+.history/
+*.code-workspace
+
+#pycharm
+.idea/
+
