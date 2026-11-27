@@ -43,6 +43,12 @@ class Post(models.Model):
     # Shown in the admin site, the Django shell and anywhere the object is printed.
     def __str__(self):
         return self.title
+    
+    def publish(self):
+        # Set the published date to the current date and time
+        self.published_date = timezone.now()
+        # Save the change to the database
+        self.save()
 
 
 # Usage:
